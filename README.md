@@ -4,6 +4,7 @@ This repository allows you to try out my Quiz game based around Artificial Intel
 Kwame Kwakye, Cohort A, Quiz Game
 
 To run my Quiz game: You click on the link below, which takes you to the webpage, where you can play the game endlessly.
+
 Link: https://claude.ai/artifact/HW8zsbznK4Up45u7eJ2n7F
 
 |Question|	|Input|	          |Output|
