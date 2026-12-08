@@ -2,9 +2,12 @@
 This repository allows you to try out my Quiz game based around Artificial Intelligence. There are five questions to answer and 3 possible message based on your final score. Have fun!
 
 Kwame Kwakye, Cohort A, Quiz Game
+
 To run my Quiz game: You click on the link below, which takes you to the webpage, where you can play the game endlessly.
 Link: https://claude.ai/artifact/HW8zsbznK4Up45u7eJ2n7F
+
 |Question|	|Input|	          |Output|
+
 |1|	        |ROLE|	          |Correct Answer. Element chosen is one of the 5.|
  
 |2|	        |X|	              |Wrong Answer. Narrow AI does focus on one task.|
