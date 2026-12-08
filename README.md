@@ -25,4 +25,4 @@ Reflection
 3. Nothing. All it added was exactly what I asked for and it was all necessary.
 4. Students for refreshing their memories and Teachers for quizzing students. What needs to be changed is the overall layout, which is now much more appealing and interesting.
 5. It was unable to run and test the optional challenge
-Word count for the Reflection: 82
+# Word count for the Reflection: 82
