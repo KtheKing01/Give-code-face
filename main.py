@@ -6,7 +6,7 @@ score = 0
 print("These 5 questions are based on the Artificial Intelligence topic of Introduction to Computing and Information Systems")
 print("Every answer must be in CAPITAL LETTERS and must be spelt correctly!")
 
-# First Question has 5 possible answers. If one of the 5 is selected, than the score gets +1 added to it and a positive comment, else no +1 is added and a negative coment is given.
+# First Question has 5 possible answers. If one of the 5 is selected, than the score gets +1 added to it and a positive comment, else no +1 is added and a negative comment is given.
 Question_1 = input("Question 1: Name 1 of the 5 elements of a good prompt? ")
 if (Question_1 == 'ROLE') or (Question_1 == 'TASK') or (Question_1 == 'CONTEXT') or (Question_1 == 'OUTPUT FORMAT') or (Question_1 == 'CONSTRAINT'):
     score = score + 1
