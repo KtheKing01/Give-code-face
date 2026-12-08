@@ -26,7 +26,7 @@ else:
 Question_3 = input("Question 3: In applications that use AI, what is the name of the system that helps in recommendation? ")
 if (Question_3 == 'PREDICTIVE TEXT'): 
     score = score + 1
-    print("Correct Answer. That is its name") 
+    print("Correct Answer. That is its name.") 
 else:
     print("Wrong Answer. That is not the name.") 
 
